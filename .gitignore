@@ -1,0 +1,9 @@
+out/
+*.class
+.DS_Store
+.claude/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
